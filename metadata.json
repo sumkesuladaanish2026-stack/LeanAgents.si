@@ -1,0 +1,6 @@
+{
+  "name": "LeanAgents",
+  "description": "One tool for your whole startup — run a 10-person team as a solo founder using 10 specialized AI agents.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
